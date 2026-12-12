@@ -8,7 +8,7 @@ on:
       - "sync_logicpower_to_prom.py"
       - ".github/workflows/sync-logicpower-prom.yml"
   schedule:
-    - cron: "17 */4 * * *"
+    - cron: "37 */4 * * *"
   workflow_dispatch:
 
 jobs:
